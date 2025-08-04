@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Breathe Easy</title>
+  <style>
+    :root {
+      --pink: #f9d5e5;
+      --nude: #fcefe3;
+      --black: #000;
+      --white: #fff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--white);
+      color: var(--black);
+    }
+
+    header {
+      background-color: var(--pink);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: var(--black);
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background-color: var(--nude);
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 2rem;
+    }
+
+    .content img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background-color: var(--pink);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: var(--black);
+    }
+
+    .button {
+      background-color: var(--black);
+      color: var(--white);
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 1rem;
+    }
+
+    .button:hover {
+      background-color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Breathe Easy</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#petition">Petition</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Protect Our Kids. Protect Our Lungs.</h2>
+    <p>Together, we can push for stronger vaping regulations in New Zealand.</p>
+    <img src="https://images.unsplash.com/photo-1597843787326-d99a29924d6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="No vaping awareness" />
+  </section>
+
+  <section class="content" id="about">
+    <h2>About This Campaign</h2>
+    <img src="https://images.unsplash.com/photo-1616440212612-4d1cb43f75d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Teen vaping concern">
+    <p><strong>Who:</strong> Concerned citizens, parents, educators, and healthcare workers across New Zealand.</p>
+    <p><strong>What:</strong> A call to tighten vaping laws to protect our youth and communities from addiction and long-term lung damage.</p>
+    <p><strong>When:</strong> Right now – before vaping becomes a normalized habit for another generation.</p>
+    <p><strong>Where:</strong> Aotearoa / New Zealand – in every school, community, and city.</p>
+    <p><strong>Why:</strong> Because the health of our children and communities comes first. The evidence is clear – lax regulations are harming our future. It's time to act.</p>
+  </section>
+
+  <section class="content" id="petition">
+    <h2>Sign the Petition</h2>
+    <img src="https://images.unsplash.com/photo-1632340489275-0e2f3ecb4ce9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Petition support">
+    <p>Your voice matters. Help us bring real change by signing our petition to introduce stronger vaping regulations in New Zealand.</p>
+    <a href="https://form.jotform.com/252147505262856" class="button" target="_blank">Sign the Petition</a>
+  </section>
+
+  <footer>
+    &copy; 2025 Breathe Easy | Designed with care for Aotearoa 💗
+  </footer>
+
+</body>
+</html>
